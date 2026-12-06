@@ -1,0 +1,241 @@
+DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="FlameBite - Delicious pizzas and burgers. Order your favourites today!">
+  <title>FlameBite | Pizza & Burger Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="#home" class="logo">FLAME<span>BITE</span></a>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+
+  <nav class="navbar" id="navbar">
+    <a href="#home">Home</a>
+    <a href="#menu">Our Menu</a>
+    <a href="#deals">Special Deals</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <button class="cart-button" id="openCart">
+    Cart <span id="cartCount">0</span>
+  </button>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="eyebrow">WELCOME TO FLAMEBITE</p>
+      <h1>Fresh From The Oven.<br><span>Made For You.</span></h1>
+      <p>Enjoy delicious pizzas and juicy burgers, freshly prepared with quality ingredients and unforgettable flavour.</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        <a href="#deals" class="btn btn-outline">View Deals</a>
+      </div>
+      <div class="hero-note">Fresh ingredients · Great taste · Made with care</div>
+    </div>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=1000&q=85" alt="Freshly prepared pizza">
+      <div class="floating-card">
+        <strong>Fresh & Delicious</strong>
+        <span>Every single bite</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <div><strong>Fresh Ingredients</strong><span>Quality in every bite</span></div>
+    <div><strong>Quick Service</strong><span>Made fresh to order</span></div>
+    <div><strong>Great Prices</strong><span>Food worth sharing</span></div>
+  </section>
+
+  <section class="section" id="menu">
+    <div class="section-heading">
+      <p class="eyebrow">EXPLORE OUR FOOD</p>
+      <h2>Our Delicious Menu</h2>
+      <p>Choose your favourite pizza or burger and make it your own.</p>
+    </div>
+
+    <div class="menu-tools">
+      <input type="search" id="searchInput" placeholder="Search pizza or burger..." aria-label="Search menu">
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">All Items</button>
+        <button class="filter-btn" data-filter="pizza">Pizzas</button>
+        <button class="filter-btn" data-filter="burger">Burgers</button>
+      </div>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+  </section>
+
+  <section class="deal-section" id="deals">
+    <div class="deal-content">
+      <p class="eyebrow">SPECIAL OFFERS</p>
+      <h2>More Flavour.<br><span>More Savings.</span></h2>
+      <p>Enjoy our special meal combinations at great prices.</p>
+      <button class="btn btn-primary" id="dealButton">Explore Deals</button>
+    </div>
+    <div class="deal-cards">
+      <article class="deal-card">
+        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80" alt="Pizza deal">
+        <h3>Pizza Combo</h3>
+        <p>One medium pizza with a refreshing drink.</p>
+        <strong>Rs. 1,299</strong>
+        <button class="deal-add" data-deal="pizza">Add Deal</button>
+      </article>
+      <article class="deal-card">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80" alt="Burger deal">
+        <h3>Burger Combo</h3>
+        <p>One delicious burger with crispy fries.</p>
+        <strong>Rs. 899</strong>
+        <button class="deal-add" data-deal="burger">Add Deal</button>
+      </article>
+      <article class="deal-card">
+        <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=600&q=80" alt="Family food deal">
+        <h3>Family Feast</h3>
+        <p>Two medium pizzas and two burgers.</p>
+        <strong>Rs. 2,999</strong>
+        <button class="deal-add" data-deal="family">Add Deal</button>
+      </article>
+    </div>
+  </section>
+
+  <section class="section rewards-section">
+    <div>
+      <p class="eyebrow">FLAMEBITE REWARDS</p>
+      <h2>Every Order Brings You Closer to a Reward</h2>
+      <p>Collect loyalty points with your demo orders. This website stores points in your browser.</p>
+    </div>
+    <div class="points-card">
+      <span>Your Reward Points</span>
+      <strong id="rewardPoints">0</strong>
+      <small>10 points for every Rs. 100 spent</small>
+    </div>
+  </section>
+
+  <section class="section reviews-section" id="reviews">
+    <div class="section-heading">
+      <p class="eyebrow">CUSTOMER FEEDBACK</p>
+      <h2>What People Say</h2>
+      <p>Some sample customer reviews for our restaurant.</p>
+    </div>
+    <div class="review-grid">
+      <article class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"The pizza was full of flavour and the crust was amazing. Great experience!"</p>
+        <strong>Sarah K.</strong>
+        <span>Pizza Lover</span>
+      </article>
+      <article class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Fresh burger, delicious sauce and generous portions. Highly recommended."</p>
+        <strong>Ahmed R.</strong>
+        <span>Burger Lover</span>
+      </article>
+      <article class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"Loved the combo deals. The website was easy to use and the menu looked great."</p>
+        <strong>Hira M.</strong>
+        <span>Happy Customer</span>
+      </article>
+    </div>
+  </section>
+
+  <section class="tracking-section">
+    <div>
+      <p class="eyebrow">ORDER TRACKING DEMO</p>
+      <h2>Track Your Order</h2>
+      <p>Enter the demo order number shown after checkout.</p>
+    </div>
+    <form id="trackingForm" class="tracking-form">
+      <input id="trackingInput" placeholder="Example: FB1001" required>
+      <button class="btn btn-primary" type="submit">Track Order</button>
+      <p id="trackingResult" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section class="section contact-section" id="contact">
+    <div class="section-heading">
+      <p class="eyebrow">GET IN TOUCH</p>
+      <h2>Contact FlameBite</h2>
+      <p>Have a question? Send us a message.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>We would love to hear from you.</h3>
+        <p>Email: hello@flamebite.example</p>
+        <p>Phone: +92 300 1234567</p>
+        <p>Location: Lahore, Pakistan</p>
+        <small>Replace these sample details with your real restaurant contact information.</small>
+      </div>
+      <form id="contactForm" class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Write your message..." rows="5" required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p id="contactMessage" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <a href="#home" class="logo">FLAME<span>BITE</span></a>
+  <p>Fresh food. Bold flavour. Good times.</p>
+  <p>© <span id="year"></span> FlameBite. All rights reserved.</p>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+  <div class="drawer-header">
+    <h2>Your Cart</h2>
+    <button id="closeCart" class="close-btn" aria-label="Close cart">×</button>
+  </div>
+  <div id="cartItems" class="cart-items">
+    <p class="empty-cart">Your cart is empty.</p>
+  </div>
+  <div class="cart-summary">
+    <div><span>Subtotal</span><strong id="subtotal">Rs. 0</strong></div>
+    <div><span>Delivery</span><strong id="delivery">Rs. 0</strong></div>
+    <div><span>Discount</span><strong id="discount">Rs. 0</strong></div>
+    <div class="grand-total"><span>Total</span><strong id="total">Rs. 0</strong></div>
+    <button id="checkoutButton" class="btn btn-primary checkout-btn">Proceed to Checkout</button>
+    <small>Free delivery on orders above Rs. 3,000.</small>
+  </div>
+</aside>
+
+<div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+  <div class="modal-content">
+    <button class="close-btn modal-close" id="closeCheckout" aria-label="Close">×</button>
+    <p class="eyebrow">COMPLETE YOUR ORDER</p>
+    <h2 id="checkoutTitle">Checkout</h2>
+    <form id="checkoutForm">
+      <input id="customerName" placeholder="Full Name" required>
+      <input id="customerPhone" type="tel" placeholder="Phone Number" required>
+      <textarea id="customerAddress" placeholder="Delivery Address" rows="3" required></textarea>
+      <select id="paymentMethod" required>
+        <option value="">Select Payment Method</option>
+        <option value="Cash on Delivery">Cash on Delivery</option>
+        <option value="Pay at Restaurant">Pay at Restaurant</option>
+      </select>
+      <p id="checkoutTotal"></p>
+      <button class="btn btn-primary checkout-btn" type="submit">Place Demo Order</button>
+    </form>
+    <div id="orderSuccess" class="order-success" aria-live="polite"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
